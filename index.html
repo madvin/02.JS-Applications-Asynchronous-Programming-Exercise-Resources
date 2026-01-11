@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>Studio X</title>
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <header class="header">
+            <div class="language-picker">
+                <button id="langToggle">БГ</button>
+                <div class="language-modal" id="langMenu">
+                    <a href="#">Български език</a>
+                    <a href="#">English</a>
+                    <a href="#">Hindi</a>
+                </div>
+            </div>
+
+            <section class="header-container">
+                <div class="nav-logo"> <img src="/images/Logo.png" alt="Studio X logo" /> </div>
+                <div class="nav-center">
+                    <div class="nav-buttons">
+                        <div class="visible-buttons">
+                            <a href="#get-started">Начало</a>
+                            <a href="#magic">Магията</a>
+                            <a href="#where">Къде?</a>
+                            <a href="#register">Запиши се</a>
+                            <a href="#footer">Футър</a>
+                            <button id="openMenu" aria-label="Open navigation menu">⋮</button>
+                        </div>
+                        <div class="options-dropdown" id="dropdownMenu">
+                            <button class="close-btn" id="closeMenu" aria-label="Close navigation menu">✕</button>
+                            <a href="#info">Информация</a>
+                            <a href="#text">Текстова Страница</a>
+                            <a href="#extras">Екстри</a>
+                        </div>
+                    </div>
+                    <div class="search-wrapper">
+                        <input type="text" id="searchInput" placeholder="Search..." />
+                        <button id="searchToggle" class="search-btn" aria-label="Search">
+                            <img src="/images/icons-24-px-24-04.png" alt="search" />
+                        </button>
+                    </div>
+
+                </div>
+            </section>
+        </header>
+        <section class="hero">
+            <div class="hero-container">
+                <h1>Think you have what it takes?</h1>
+            </div>
+        </section>
+    </div>
+    <script type="module" src="/src/index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+
+> studio-x@1.0.0 dev /app
+> vite
+
+9:33:44 PM [vite] (client) Re-optimizing dependencies because lockfile has changed
+
+  VITE v7.3.1  ready in 851 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+ ELIFECYCLE  Command failed with exit code 143.
