@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>Studio X</title>
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <header class="header">
+            <div class="header-container">
+                <div class="nav-logo"> <img src="/public/images/Logo.png" alt="Studio X logo" /> </div>
+                <div class="nav-center">
+                    <div class="nav-buttons">
+                        <div class="visible-buttons">
+                            <a href="#get-started" class="active">Начало</a>
+                            <a href="#magic">Магията</a>
+                            <a href="#where">Къде?</a>
+                            <a href="#register">Запиши се</a>
+                            <a href="#footer">Футър</a>
+                            <button id="openMenu">⋮</button>
+                        </div>
+                    </div>
+                    <div class="search-wrapper">
+                        <input type="text" id="searchInput" placeholder="Търси в сайта..." />
+                        <button id="searchToggle" class="search-btn">
+                            <img src="/public/images/icons-24-px-24-04.png" alt="search" />
+                        </button>
+                    </div>
+                </div>
+                <div class="language-picker">
+                    <button id="langToggle">БГ</button>
+                    <div class="language-modal" id="langMenu">
+                        <a href="#">Български език</a>
+                        <a href="#">English</a>
+                        <a href="#">Hindi</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Mobile/Side Menu -->
+        <div class="options-dropdown" id="dropdownMenu">
+            <button class="close-btn" id="closeMenu">✕</button>
+            <a href="#get-started">Начало</a>
+            <a href="#magic">Магията</a>
+            <a href="#where">Къде?</a>
+            <a href="#register">Запиши се</a>
+            <a href="#footer">Футър</a>
+            <a href="#info">Информация</a>
+            <a href="#text">Текстова Страница</a>
+            <a href="#extras">Екстри</a>
+            <div class="search-wrapper">
+                <input type="text" id="mobileSearchInput" placeholder="Търси в сайта..." />
+                <button id="mobileSearchToggle" class="search-btn">
+                    <img src="/public/images/icons-24-px-24-04.png" alt="search" />
+                </button>
+            </div>
+            <div class="language-picker">
+                <button id="mobileLangToggle">БГ</button>
+                <div class="language-modal" id="mobileLangMenu">
+                    <a href="#">Български език</a>
+                    <a href="#">English</a>
+                    <a href="#">Hindi</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="hero">
+            <h1>Think you have what it takes?</h1>
+            <div class="hero-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </section>
+    </div>
+    <script type="module" src="/src/index.js"></script>
+</body>
+
+</html>
