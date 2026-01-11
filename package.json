@@ -1,0 +1,17 @@
+{
+  "name": "studio-x",
+  "version": "1.0.0",
+  "description": "task UI for studio-x",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
